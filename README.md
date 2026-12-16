@@ -112,7 +112,7 @@ AI で動画編集を自動化するデスクトップアプリ。無音カッ�
 #### 手順2：ソースコードの取得
 コマンドプロンプトで任意の作業フォルダへ移動し、リポジトリを取得（または画面上部の「Code」＞「Download ZIP」から展開）
 ```cmd
-git clone [https://github.com/oikawa-r/EditAI.git](https://github.com/oikawa-r/EditAI.git)
+git clone https://github.com/oikawa-r/EditAI.git
 cd EditAI
 ```
 
